@@ -72,5 +72,5 @@ pytest
 ## 🤝 Connect
 
 Follow along as I document daily ML/DL implementations, debugging lessons, and PyTorch code-review insights:
-- **LinkedIn:** _[Add your LinkedIn URL]_
-- **Instagram:** _[Add your Instagram URL]_
+- **LinkedIn:** _[https://www.linkedin.com/in/gyanendra-prakash-a65122168/]_
+
